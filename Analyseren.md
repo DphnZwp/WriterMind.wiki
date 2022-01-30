@@ -1,5 +1,3 @@
-**WriterMind is een persoonlijke project van mij en is nog een work in progress.**
-
 ## Analyseren
 Ik had dit design in 2018 voor de opleiding Mediavormgever gemaakt. Ik had toen de opdracht om een app idee te maken en daarvoor een ontwerp te maken. Ik had toen een uil bedacht omdat ik in tijdsnood was. Ik kon op dat moment geen andere ideeën op tijd bedenken. Het idee van WriterMind is dat het een writer’s block app wordt. Writer’s block is het tijdelijke onvermogen van een schrijver of componist om te schrijven. Je kan de app gebruiken voor boeken schrijven, huiswerk of projecten. In de website kan je uitdagingen voor jezelf maken. Zoals instellen hoeveel woorden je minimaal wil schrijven. Je kan ook een deadline voor jezelf instellen zodat je weet wanneer je document af moet zijn. Het doel van deze website is om meer discipline te krijgen om te schrijven en om je projecten of huiswerk af te maken in plaats van uit te stellen. Maar ik wil voor dit idee een nieuwe ontwerp maken. Maar deze keer voor een **website** in plaats van een **app**.
 
