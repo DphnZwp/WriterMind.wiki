@@ -1,8 +1,7 @@
 Old design
 
-![Android Mobile – 1](https://user-images.githubusercontent.com/69635977/151708312-af4f5f5b-478b-41f8-9104-89bcdf2b261b.png)
-
-![iPhone 6-7-8 – 1](https://user-images.githubusercontent.com/69635977/151708313-f78437f7-2487-4725-82ba-c8e62c1d73db.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708312-af4f5f5b-478b-41f8-9104-89bcdf2b261b.png" alt="">
+<img src="https://user-images.githubusercontent.com/69635977/151708313-f78437f7-2487-4725-82ba-c8e62c1d73db.png" alt="">
 
 ![iPhone X-XS-11 Pro – 1](https://user-images.githubusercontent.com/69635977/151708314-9a7dfb3d-ef53-4bfc-a713-ae511f1e6905.png)
 
