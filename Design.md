@@ -8,7 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708320-c17e6f38-ef05-453b-943e-9da074f8be01.png" alt="">
 
-![iPhone X-XS-11 Pro – 5](https://user-images.githubusercontent.com/69635977/151708322-b81e00df-c5c0-4a68-8faf-8b95f3c9b074.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708322-b81e00df-c5c0-4a68-8faf-8b95f3c9b074.png" alt="">
 
 ![iPhone X-XS-11 Pro – 6](https://user-images.githubusercontent.com/69635977/151708323-96851407-7b84-43a0-bdb4-1778b10bd840.png)
 
