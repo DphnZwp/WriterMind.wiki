@@ -6,7 +6,7 @@ Old design
 
 <img src="https://user-images.githubusercontent.com/69635977/151708318-24ae4f09-ed9d-408f-b588-6cc322f452cb.png" alt="">
 
-![iPhone X-XS-11 Pro – 4](https://user-images.githubusercontent.com/69635977/151708320-c17e6f38-ef05-453b-943e-9da074f8be01.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708320-c17e6f38-ef05-453b-943e-9da074f8be01.png" alt="">
 
 ![iPhone X-XS-11 Pro – 5](https://user-images.githubusercontent.com/69635977/151708322-b81e00df-c5c0-4a68-8faf-8b95f3c9b074.png)
 
