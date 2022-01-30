@@ -18,8 +18,8 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708326-99926f8e-0339-4b0f-abd1-2281c9cc36ac.png" alt="">
 
-![iPhone X-XS-11 Pro – 10](https://user-images.githubusercontent.com/69635977/151708327-1cfefdd6-471b-4c79-a3b1-152fbe5273f3.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708327-1cfefdd6-471b-4c79-a3b1-152fbe5273f3.png" alt="">
 
-![iPhone X-XS-11 Pro – 11](https://user-images.githubusercontent.com/69635977/151708328-bf0edbde-3b17-468d-afe0-5247ef7fc993.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708328-bf0edbde-3b17-468d-afe0-5247ef7fc993.png" alt="">
 
-![iPhone X-XS-11 Pro – 12](https://user-images.githubusercontent.com/69635977/151708330-d31ca476-e6a6-4626-93a7-3774a803596e.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708330-d31ca476-e6a6-4626-93a7-3774a803596e.png" alt="">
