@@ -21,5 +21,3 @@
 <img src="https://user-images.githubusercontent.com/69635977/151708327-1cfefdd6-471b-4c79-a3b1-152fbe5273f3.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708328-bf0edbde-3b17-468d-afe0-5247ef7fc993.png" alt="">
-
-<img src="https://user-images.githubusercontent.com/69635977/151708330-d31ca476-e6a6-4626-93a7-3774a803596e.png" alt="">
