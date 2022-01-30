@@ -8,7 +8,7 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708317-b8e356d4-adb7-43c6-b7a5-9feaa937bff0.png" alt="">
 
-<img src="https://user-images.githubusercontent.com/69635977/151709259-6b56d195-4829-4741-97f8-ea0027dc1aec.png" alt="" width="380px">
+<img src="https://user-images.githubusercontent.com/69635977/151709259-6b56d195-4829-4741-97f8-ea0027dc1aec.png" alt="" width="370px">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708322-b81e00df-c5c0-4a68-8faf-8b95f3c9b074.png" alt="">
 
