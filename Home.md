@@ -2,5 +2,5 @@ Welcome to the WriterMind wiki!
 
 Find your way through the Development Lifecycle:
 
-- [Analysis](https://github.com/DphnZwp/WriterMind/wiki/Analysis)
-- [Design](https://github.com/DphnZwp/WriterMind/wiki/Design)
+- [Analyseren](https://github.com/DphnZwp/WriterMind/wiki/Analyseren)
+- [Ontwerp](https://github.com/DphnZwp/WriterMind/wiki/Design)
