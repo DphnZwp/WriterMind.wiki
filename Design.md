@@ -16,6 +16,11 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708318-24ae4f09-ed9d-408f-b588-6cc322f452cb.png" alt="">
 
+## New design
+
+![Desktop - 3 (4)](https://user-images.githubusercontent.com/69635977/151709382-f876f99b-1d7e-4645-a04f-9524ddbc36ac.png)
+
+
 <img src="https://user-images.githubusercontent.com/69635977/151708320-c17e6f38-ef05-453b-943e-9da074f8be01.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708325-485f1cf2-3986-438a-ae55-36695cf3ba14.png" alt="">
