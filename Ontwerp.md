@@ -1,4 +1,4 @@
-## Old design
+## Oud ontwerp
 
 <img src="https://user-images.githubusercontent.com/69635977/151708324-a3b7aeaf-ae4c-4efe-bcf2-71201b43225c.png" alt="">
 
@@ -22,6 +22,6 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708328-bf0edbde-3b17-468d-afe0-5247ef7fc993.png" alt="">
 
-## New design
+## Nieuw ontwerp
 
 ![Desktop - 3 (4)](https://user-images.githubusercontent.com/69635977/151709382-f876f99b-1d7e-4645-a04f-9524ddbc36ac.png)
