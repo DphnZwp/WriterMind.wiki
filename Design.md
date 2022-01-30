@@ -1,6 +1,6 @@
 ## Old design
 
-<img src="https://user-images.githubusercontent.com/69635977/151708325-485f1cf2-3986-438a-ae55-36695cf3ba14.png" alt="">
+<img src="https://user-images.githubusercontent.com/69635977/151708326-99926f8e-0339-4b0f-abd1-2281c9cc36ac.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708513-197a35cf-c0bb-4f6e-a120-69ae0fa98c03.png" alt="">
 
@@ -16,7 +16,7 @@
 
 ![iPhone X-XS-11 Pro – 7](https://user-images.githubusercontent.com/69635977/151708324-a3b7aeaf-ae4c-4efe-bcf2-71201b43225c.png)
 
-![iPhone X-XS-11 Pro – 9](https://user-images.githubusercontent.com/69635977/151708326-99926f8e-0339-4b0f-abd1-2281c9cc36ac.png)
+<img src="https://user-images.githubusercontent.com/69635977/151708325-485f1cf2-3986-438a-ae55-36695cf3ba14.png" alt="">
 
 ![iPhone X-XS-11 Pro – 10](https://user-images.githubusercontent.com/69635977/151708327-1cfefdd6-471b-4c79-a3b1-152fbe5273f3.png)
 
