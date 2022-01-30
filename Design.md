@@ -1,5 +1,7 @@
 ## Old design
 
+<img src="https://user-images.githubusercontent.com/69635977/151708324-a3b7aeaf-ae4c-4efe-bcf2-71201b43225c.png" alt="">
+
 <img src="https://user-images.githubusercontent.com/69635977/151708513-197a35cf-c0bb-4f6e-a120-69ae0fa98c03.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708317-b8e356d4-adb7-43c6-b7a5-9feaa937bff0.png" alt="">
@@ -11,8 +13,6 @@
 <img src="https://user-images.githubusercontent.com/69635977/151708322-b81e00df-c5c0-4a68-8faf-8b95f3c9b074.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708323-96851407-7b84-43a0-bdb4-1778b10bd840.png" alt="">
-
-<img src="https://user-images.githubusercontent.com/69635977/151708324-a3b7aeaf-ae4c-4efe-bcf2-71201b43225c.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708325-485f1cf2-3986-438a-ae55-36695cf3ba14.png" alt="">
 
