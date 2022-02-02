@@ -1,5 +1,5 @@
 ## Oud ontwerp
-
+Hier is de link van de prototype [https://lnkd.in/dKE-qRg](https://lnkd.in/dKE-qRg).
 <img src="https://user-images.githubusercontent.com/69635977/151708324-a3b7aeaf-ae4c-4efe-bcf2-71201b43225c.png" alt="">
 
 <img src="https://user-images.githubusercontent.com/69635977/151708513-197a35cf-c0bb-4f6e-a120-69ae0fa98c03.png" alt="">
