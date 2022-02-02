@@ -22,13 +22,13 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708328-bf0edbde-3b17-468d-afe0-5247ef7fc993.png" alt="">
 
-## Nieuwe logo
+## Nieuw ontwerp
+
+### Nieuwe logo
 
 ![Desktop - 7](https://user-images.githubusercontent.com/69635977/152160407-43bd717e-df2c-41b8-aaf1-205029f0ba67.png)
 
-## Nieuw ontwerp
-
-Ik probeer nog uit te zoeken welke kleur ik leuk vind.
+### Ik probeer nog uit te zoeken welke kleur ik leuk vind
 ![Desktop - 2](https://user-images.githubusercontent.com/69635977/152158890-c0010d65-9e9f-4b44-a2d5-7fd3e5c701b0.png)
 ![Desktop - 3](https://user-images.githubusercontent.com/69635977/152158905-76ddc4e7-7ffb-4c87-97f7-facf54bbbed4.png)
 ![Desktop - 6](https://user-images.githubusercontent.com/69635977/152158923-b7fe021b-a22f-40d4-b802-9ef135d4c45a.png)
