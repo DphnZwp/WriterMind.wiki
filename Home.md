@@ -1,6 +1,6 @@
-Welcome to the WriterMind wiki!
+Welkom in de WriterMind wiki!
 
-Find your way through the Development Lifecycle:
+Vind je weg door het Development Lifecycle:
 
 - [Analyseren](https://github.com/DphnZwp/WriterMind/wiki/Analyseren)
 - [Ontwerp](https://github.com/DphnZwp/WriterMind/wiki/Ontwerp)
