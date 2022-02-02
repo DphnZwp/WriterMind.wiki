@@ -1,4 +1,4 @@
-Welkom in de WriterMind wiki!
+Welkom in de WriterMind🖊️🧠 wiki!
 
 Vind je weg door het Development Lifecycle:
 
