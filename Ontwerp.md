@@ -22,6 +22,9 @@
 
 <img src="https://user-images.githubusercontent.com/69635977/151708328-bf0edbde-3b17-468d-afe0-5247ef7fc993.png" alt="">
 
+#Nieuwe logo
+![Desktop - 7](https://user-images.githubusercontent.com/69635977/152160407-43bd717e-df2c-41b8-aaf1-205029f0ba67.png)
+
 ## Nieuw ontwerp
 
 Ik probeer nog uit te zoeken welke kleur ik leuk vind.
